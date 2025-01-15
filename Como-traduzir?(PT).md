@@ -37,7 +37,7 @@ Também aparecerá uma janela de visualização, nele pode ver como os elementos
 
 <br/>
 
-![Editar elementos](https://github.com/user-attachments/assets/0b3004e3-ba13-4ac6-a92b-234f718c33a7)
+![Edite elemento!](https://github.com/user-attachments/assets/3d85653b-af85-4bcd-8051-bad2c61be433)
 
 Algumas vezes alguns texto ficam cortado. Mas você pode ajustar os elementos (Botão, visualização do texto, mudar o local do botão) clicando nela.
 
