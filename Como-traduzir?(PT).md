@@ -3,13 +3,31 @@ Introdução
 O objetivo desse wiki é ajudar você na tradução do WolfRPGEditor!
 Quais ferramentas eu usei para fazer a tradução e algumas dicas.
 
-* 1. Explicação do .dll e os dois arquivos de texto;
+* 1. Explicação do Editor.lang.dll, Editor.lang.SystemString.txt e Editor.lang.SystemValue.txt;
 
 * 2. Resource Hacker;
 
 * 3. Testando a tradução;
 
 * 4. Algumas dicas;
+
+### 1.Explicação do Editor.lang.dll, Editor.lang.SystemString.txt e Editor.lang.SystemValue.txt
+
+Para ter o WolfRPGEditor traduzido, você precisa de três coisas:
+
+- Editor.Lang.dll
+
+  > Menu principal, Comandos, Databases(UserDb, VarDb e SystemDb), Editar Eventos, ícones e etc.
+
+  > Edite usando Resource hacker, a não ser que tenha outro jeito.
+
+- Editor.Lang.SystemString.txt 
+
+  > Se refere ao SystemDb tipo 5. Edite usando um editor de texto 
+
+- Editor.Lang.SystemValue.txt
+
+  > Se refere ao SystemDb tipo 6. Edite usando um editor de texto 
 
 ### 2.[Resource Hacker](https://www.angusj.com/resourcehacker/)
 
@@ -58,3 +76,15 @@ Sempre backup seu arquivo. Quando você salva, um arquivo original antes da edi�
 
 ### 3.Testando tradução
 
+![iTeste!!!](https://github.com/user-attachments/assets/0c390d5b-3c03-44ca-93e3-bf045918f3d2)
+
+Quando querer testar sua tradução, coloque o dll e o dois textos, no mesmo local do Editor.exe.
+
+Você saberá que está funcionando quando banner dizer "Editor.Lang.dll mode".
+
+### 4.Algumas dicas
+  
+
+   > Se a tradução não funcionar e o backup também não. Com o dll original faça action > add from a resources files, escolha overwrite e tenha certeza que a linguagem é o mesmo. Isso vai substitui os recursos com o dll que você escolheu. Normalmente isso resolve o problema. (Pra mim)
+
+   > Resource hack tem uma função de procurar, mas apenas procura o recurso que selecionou. Se quer usar outro programa, faça action > save [Recurso escolhido] group to an RC file. Isso salva o recurso no formato de rc, que então pode ser aberto por um editor de texto ou talvez sua IDE de preferência.
