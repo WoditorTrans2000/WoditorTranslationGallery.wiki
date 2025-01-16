@@ -1,4 +1,4 @@
-Introdução (PT) | (ENG)
+(PT) | (ENG)
 
 O objetivo desse wiki é ajudar você na tradução do WolfRPGEditor!
 Quais ferramentas eu usei para fazer a tradução e algumas dicas.
