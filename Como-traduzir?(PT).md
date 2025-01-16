@@ -1,15 +1,15 @@
-Introdução
+Introdução (PT) | (ENG)
 
 O objetivo desse wiki é ajudar você na tradução do WolfRPGEditor!
 Quais ferramentas eu usei para fazer a tradução e algumas dicas.
 
-* 1. Explicação do Editor.lang.dll, Editor.lang.SystemString.txt e Editor.lang.SystemValue.txt;
+* 1. [Explicação do Editor.lang.dll, Editor.lang.SystemString.txt e Editor.lang.SystemValue.txt;](https://github.com/WoditorTrans2000/WoditorTranslationGallery/wiki/Como-traduzir%3F%28PT%29/_edit#1explica%C3%A7%C3%A3o-do-editorlangdll-editorlangsystemstringtxt-e-editorlangsystemvaluetxt)
 
-* 2. Resource Hacker;
+* 2. [Resource Hacker;](https://github.com/WoditorTrans2000/WoditorTranslationGallery/wiki/Como-traduzir%3F%28PT%29/_edit#2resource-hacker)
 
-* 3. Testando a tradução;
+* 3. [Testando a tradução;](https://github.com/WoditorTrans2000/WoditorTranslationGallery/wiki/Como-traduzir%3F%28PT%29/_edit#3testando-tradu%C3%A7%C3%A3o)
 
-* 4. Algumas dicas;
+* 4. [Algumas dicas;](https://github.com/WoditorTrans2000/WoditorTranslationGallery/wiki/Como-traduzir%3F%28PT%29/_edit#4algumas-dicas)
 
 ### 1.Explicação do Editor.lang.dll, Editor.lang.SystemString.txt e Editor.lang.SystemValue.txt
 
