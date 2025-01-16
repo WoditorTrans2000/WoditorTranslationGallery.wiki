@@ -1,4 +1,4 @@
-(PT) | [(ENG)](https://github.com/WoditorTrans2000/WoditorTranslationGallery/wiki/Como-traduzir%3F(PT))
+(PT) | [(ENG)](https://github.com/WoditorTrans2000/WoditorTranslationGallery/wiki/If-you-want-to-Translate-(ING))
 
 O objetivo desse wiki é ajudar você na tradução do WolfRPGEditor!
 Quais ferramentas eu usei para fazer a tradução e algumas dicas.
